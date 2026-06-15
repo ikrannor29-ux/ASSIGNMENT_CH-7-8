@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Student Registration Form</h1>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="Team.html">Team</a>
+    <a href="Registration.html">Registration</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+<form>
+    <fieldset>
+
+<label>Full Name</label>
+<input type="text" required>
+
+<label>Email</label>
+<input type="email" required>
+
+<label>Password</label>
+<input type="password" required>
+
+<label>Age</label>
+<input type="number">
+
+<label>Date of Birth</label>
+<input type="date">
+
+        <label for="#">Gender</label>
+        <br><br>
+        <label for="female">Female</label>
+        <input type="radio" name="gender" value="Male" id="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="Other" id="other">
+        
+
+
+<br><br>
+<label>SKILLS</label>
+
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JavaScript
+<br><br>
+<label>Department</label>
+
+<select>
+<option>Networking</option>
+<option>Medicine</option>
+<option>Accounting</option>
+<option>Business</option>
+</select>
+
+<label>Address</label>
+<textarea rows="5"></textarea>
+
+<input type="submit" value="SUBMIT" style="background-color: #003366; color: white;">
+    </fieldset>
+</form>
+
+</body>
+</html>
